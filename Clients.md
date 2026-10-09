@@ -9,7 +9,10 @@ If you do not see a platform, it means there is currently no plugin/tweak, serve
 ## FAQ
 
 **Q: Will the Xbox One ever be supported?**
+
 A: Currently, no viable tools like emulators or homebrew solutions exist for the Xbox One (or Series), meaning Disney Infinity will remain unsupported on this platform for now.
 
+
 **Q: Why is my client not connecting to the server?**
+
 A: Check: Is the server running? If not, run `node index` in the root of the server repo. Is the IP address/domain and port correct? Is the specified port allowed by your computer's firewall?
